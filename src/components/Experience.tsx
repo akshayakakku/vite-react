@@ -6,7 +6,7 @@ const experiences = [
   {
     company: 'Eracom Technologies Pvt Ltd',
     position: 'Backend Developer',
-    period: 'November 2023 - Present',
+    period: 'November 2023 - December 2025',
     achievements: [
       'Developed and maintained backend systems using CodeIgniter 3 and Express.js',
       'Designed and optimized RESTful APIs to enhance system efficiency and performance',
